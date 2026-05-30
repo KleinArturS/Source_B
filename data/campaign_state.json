@@ -1,0 +1,27 @@
+{
+  "save_version": "0.5",
+  "campaign_title": "Untitled AI Narrative Campaign",
+  "turn_number": 0,
+  "current_scene": {
+    "location_id": null,
+    "time_of_day": "late afternoon",
+    "environment": "quiet, unfamiliar, with distant signs of habitation",
+    "immediate_situation": "The player character has just arrived in an unknown world.",
+    "current_decision_point": "Observe the surroundings, approach the signs of habitation, or leave the area.",
+    "active_npc_ids": []
+  },
+  "player_character": {
+    "name": null,
+    "description": "A stranger in an unknown world.",
+    "condition": "healthy",
+    "inventory": [],
+    "known_facts": []
+  },
+  "last_state_summary": "The campaign begins.",
+  "continuity_rules": [
+    "Do not control the player's character.",
+    "Do not invent past events not present in the save file.",
+    "Only describe what the player character can observe.",
+    "Keep consequences consistent across turns."
+  ]
+}

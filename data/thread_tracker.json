@@ -1,0 +1,19 @@
+{
+  "threads": [
+    {
+      "id": "thr_0001",
+      "title": "Find out where the player character has arrived.",
+      "description": "The player character has arrived in an unknown world.",
+      "status": "open",
+      "created_turn": 0,
+      "updated_turn": 0,
+      "urgency": "medium",
+      "related_npcs": [],
+      "related_factions": [],
+      "related_locations": [],
+      "known_to_player": true,
+      "consequences_if_ignored": "The player may remain lost.",
+      "notes": []
+    }
+  ]
+}
